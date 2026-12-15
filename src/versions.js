@@ -5,7 +5,7 @@
  * version of the tool we use.
  */
 const toolVersions = {
-  go: "1.26",
+  go: "1.27",
   "go-critic": "v0.14.3",
   "go-junit-report": "v2.1.0",
   goimports: "v0.45.0",
