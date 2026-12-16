@@ -34,7 +34,7 @@ const toolVersions = {
    */
   python: "3.13",
   shfmt: "v3.15.0",
-  staticcheck: "v0.7.0",
+  staticcheck: "v0.8.2",
   /**
    * We are choosing to remain on v1.5 due to HashiCorp's decision to change
    * the license of Terraform from MPL 2.0 to BSL starting with 1.6.0. This is
